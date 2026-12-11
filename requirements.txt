@@ -1,0 +1,4 @@
+# Install with: pip install -r requirements.txt   (Python 3.12, Ubuntu / WSL2)
+# The constraints file pins every Airflow dependency to a version tested with Airflow 3.4.0.
+-c https://raw.githubusercontent.com/apache/airflow/constraints-3.4.0/constraints-3.12.txt
+apache-airflow==3.4.0

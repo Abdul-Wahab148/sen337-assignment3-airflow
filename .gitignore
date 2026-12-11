@@ -1,0 +1,24 @@
+# Airflow runtime files (AIRFLOW_HOME is this repository folder)
+airflow.db
+airflow.db-*
+airflow.cfg
+logs/
+*.pid
+webserver_config.py
+
+# Generated admin password: never commit it
+simple_auth_manager_passwords.json.generated
+
+# Output files written by the DAGs
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets and editor files
+.env
+*.env
+.vscode/
